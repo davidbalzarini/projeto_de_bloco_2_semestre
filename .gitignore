@@ -1,0 +1,8 @@
+target/
+lib/
+dados/
+_tmp/
+qrcode-whatsapp.png
+relatorio_engajamento_*.csv
+.idea/
+*.iml

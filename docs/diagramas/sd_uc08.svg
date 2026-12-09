@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="852" viewBox="0 0 1350 852">
+<defs><marker id="full" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker><marker id="open" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8" fill="none" stroke="#222"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<line x1="79.2" y1="58" x2="79.2" y2="842" stroke="#888" stroke-dasharray="4,4"/>
+<circle cx="79.2" cy="20" r="6" fill="none" stroke="#222"/><line x1="79.2" y1="26" x2="79.2" y2="38" stroke="#222"/><line x1="70.2" y1="30" x2="88.2" y2="30" stroke="#222"/><line x1="79.2" y1="38" x2="72.2" y2="47" stroke="#222"/><line x1="79.2" y1="38" x2="86.2" y2="47" stroke="#222"/>
+<text x="79.2" y="59" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Gestor/Operador</text>
+<line x1="329.8" y1="58" x2="329.8" y2="842" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="270.5" y="14" width="118.5" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="329.8" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:MenuController</text>
+<line x1="580.2" y1="58" x2="580.2" y2="842" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="521.0" y="14" width="118.5" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="580.2" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:AuthController</text>
+<line x1="738.5" y1="58" x2="738.5" y2="842" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="663.5" y="14" width="150.0" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="738.5" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:AutenticacaoService</text>
+<line x1="996.4" y1="58" x2="996.4" y2="842" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="927.7" y="14" width="137.4" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="996.4" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:UsuarioRepository</text>
+<line x1="1144.1" y1="58" x2="1144.1" y2="842" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="1089.1" y="14" width="110.0" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="1144.1" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">u:Usuario</text>
+<line x1="79.2" y1="84" x2="329.8" y2="84" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="204.5" y="79" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">informa usuário e senha</text>
+<line x1="329.8" y1="114" x2="580.2" y2="114" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="455.0" y="109" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">POST /api/auth/login {login, senha}</text>
+<line x1="580.2" y1="144" x2="738.5" y2="144" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="659.4" y="139" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">login(login, senha)</text>
+<line x1="738.5" y1="174" x2="996.4" y2="174" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="867.5" y="169" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">findByLogin(login)</text>
+<line x1="996.4" y1="204" x2="738.5" y2="204" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="867.5" y="199" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">u</text>
+<line x1="738.5" y1="234" x2="1144.1" y2="234" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="941.3" y="229" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">autenticar(senha, agora)</text>
+<path d="M1144.1,300 h34 v16 h-34" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1184.1" y="304" font-size="11" font-family="Helvetica, Arial, sans-serif" fill="#111">tentativasFalhas = 0</text>
+<line x1="1144.1" y1="334" x2="738.5" y2="334" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="941.3" y="329" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">true</text>
+<path d="M1144.1,394 h34 v16 h-34" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1184.1" y="398" font-size="11" font-family="Helvetica, Arial, sans-serif" fill="#111">tentativasFalhas++</text>
+<path d="M1144.1,464 h34 v16 h-34" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1184.1" y="468" font-size="11" font-family="Helvetica, Arial, sans-serif" fill="#111">bloquear(agora)</text>
+<rect x="22.0" y="424" width="1306.1" height="68" fill="none" stroke="#555" stroke-width="1"/>
+<path d="M22.0,424 h34.9 v12 l-6,7 h-28.9 z" fill="#eef1f7" stroke="#555"/>
+<text x="27.0" y="438" font-size="11" font-weight="bold" font-family="Helvetica, Arial, sans-serif">opt</text>
+<text x="62.9" y="438" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[tentativasFalhas &gt;= 5]</text>
+<line x1="1144.1" y1="506" x2="738.5" y2="506" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="941.3" y="501" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">false</text>
+<rect x="14.0" y="260" width="1322.1" height="270" fill="none" stroke="#555" stroke-width="1"/>
+<path d="M14.0,260 h34.9 v12 l-6,7 h-28.9 z" fill="#eef1f7" stroke="#555"/>
+<text x="19.0" y="274" font-size="11" font-weight="bold" font-family="Helvetica, Arial, sans-serif">alt</text>
+<text x="54.9" y="274" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[senha confere]</text>
+<line x1="14.0" y1="356" x2="1336.1" y2="356" stroke="#555" stroke-dasharray="5,4"/>
+<text x="24.0" y="370" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[senha incorreta]</text>
+<line x1="738.5" y1="544" x2="996.4" y2="544" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="867.5" y="539" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">save(u)</text>
+<path d="M738.5,610 h34 v16 h-34" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="778.5" y="614" font-size="11" font-family="Helvetica, Arial, sans-serif" fill="#111">cria SessaoAtiva(token, expiraEm)</text>
+<line x1="738.5" y1="644" x2="580.2" y2="644" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="659.4" y="639" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">sessão</text>
+<line x1="580.2" y1="674" x2="329.8" y2="674" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="455.0" y="669" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">200 {token, usuario}</text>
+<line x1="329.8" y1="704" x2="79.2" y2="704" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="204.5" y="699" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">menu do perfil (Gestor ou Operador)</text>
+<line x1="580.2" y1="764" x2="329.8" y2="764" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="455.0" y="759" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">401 {erro, tentativas restantes}</text>
+<line x1="329.8" y1="794" x2="79.2" y2="794" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="204.5" y="789" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">mensagem de erro e nova tentativa</text>
+<rect x="14.0" y="570" width="1322.1" height="248" fill="none" stroke="#555" stroke-width="1"/>
+<path d="M14.0,570 h34.9 v12 l-6,7 h-28.9 z" fill="#eef1f7" stroke="#555"/>
+<text x="19.0" y="584" font-size="11" font-weight="bold" font-family="Helvetica, Arial, sans-serif">alt</text>
+<text x="54.9" y="584" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[autenticado]</text>
+<line x1="14.0" y1="726" x2="1336.1" y2="726" stroke="#555" stroke-dasharray="5,4"/>
+<text x="24.0" y="740" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[FA1: credenciais inválidas ou conta bloqueada]</text>
+</svg>

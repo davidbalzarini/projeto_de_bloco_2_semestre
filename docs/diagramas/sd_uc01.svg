@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1537" height="736" viewBox="0 0 1537 736">
+<defs><marker id="full" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker><marker id="open" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8" fill="none" stroke="#222"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<line x1="79.2" y1="58" x2="79.2" y2="726" stroke="#888" stroke-dasharray="4,4"/>
+<circle cx="79.2" cy="20" r="6" fill="none" stroke="#222"/><line x1="79.2" y1="26" x2="79.2" y2="38" stroke="#222"/><line x1="70.2" y1="30" x2="88.2" y2="30" stroke="#222"/><line x1="79.2" y1="38" x2="72.2" y2="47" stroke="#222"/><line x1="79.2" y1="38" x2="86.2" y2="47" stroke="#222"/>
+<text x="79.2" y="59" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Operador/Gestor</text>
+<line x1="369.2" y1="58" x2="369.2" y2="726" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="291.1" y="14" width="156.3" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="369.2" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:ContatoCliController</text>
+<line x1="588.2" y1="58" x2="588.2" y2="726" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="519.5" y="14" width="137.4" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="588.2" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:ContatoController</text>
+<line x1="878.2" y1="58" x2="878.2" y2="726" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="819.0" y="14" width="118.5" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="878.2" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:ContatoService</text>
+<line x1="1040.5" y1="58" x2="1040.5" y2="726" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="985.5" y="14" width="110.0" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="1040.5" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">c:Contato</text>
+<line x1="1185.1" y1="58" x2="1185.1" y2="726" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="1119.5" y="14" width="131.1" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="1185.1" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:CategoriaService</text>
+<line x1="1343.3" y1="58" x2="1343.3" y2="726" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="1274.6" y="14" width="137.4" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="1343.3" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:ContatoRepository</text>
+<line x1="79.2" y1="84" x2="369.2" y2="84" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="85.2" y="79" font-size="11" text-anchor="start" font-family="Helvetica, Arial, sans-serif" fill="#111">Novo contato: nome, telefone, categorias, região</text>
+<line x1="369.2" y1="114" x2="588.2" y2="114" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="478.8" y="109" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">POST /api/contatos</text>
+<line x1="588.2" y1="144" x2="878.2" y2="144" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="594.2" y="139" font-size="11" text-anchor="start" font-family="Helvetica, Arial, sans-serif" fill="#111">cadastrar(autor, nome, telefone, categoriaIds, regiao)</text>
+<line x1="878.2" y1="174" x2="1040.5" y2="174" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="959.4" y="169" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">new Contato(...)</text>
+<line x1="1040.5" y1="240" x2="878.2" y2="240" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="959.4" y="235" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">RegraNegocioException</text>
+<line x1="588.2" y1="270" x2="369.2" y2="270" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="478.8" y="265" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">422 {erro: campos pendentes}</text>
+<rect x="14.0" y="200" width="1508.8" height="94" fill="none" stroke="#555" stroke-width="1"/>
+<path d="M14.0,200 h34.9 v12 l-6,7 h-28.9 z" fill="#eef1f7" stroke="#555"/>
+<text x="19.0" y="214" font-size="11" font-weight="bold" font-family="Helvetica, Arial, sans-serif">opt</text>
+<text x="54.9" y="214" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[FA1: campo obrigatório ausente ou telefone inválido]</text>
+<line x1="878.2" y1="308" x2="1185.1" y2="308" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1031.7" y="303" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">validarExistem(categoriaIds)</text>
+<line x1="878.2" y1="338" x2="1343.3" y2="338" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1110.8" y="333" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">findByTelefone(telefone)</text>
+<line x1="1343.3" y1="368" x2="878.2" y2="368" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="1110.8" y="363" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">Optional&lt;Contato&gt;</text>
+<line x1="878.2" y1="434" x2="588.2" y2="434" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="733.2" y="429" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">ContatoDuplicadoException(id)</text>
+<line x1="588.2" y1="464" x2="369.2" y2="464" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="478.8" y="459" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">409 {erro, contatoExistenteId}</text>
+<line x1="369.2" y1="494" x2="79.2" y2="494" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="224.2" y="489" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">oferece atualizar o contato existente (UC05)</text>
+<line x1="878.2" y1="554" x2="1343.3" y2="554" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1110.8" y="549" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">save(c)</text>
+<path d="M1343.3,584 h34 v16 h-34" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1383.3" y="588" font-size="11" font-family="Helvetica, Arial, sans-serif" fill="#111">grava contatos.csv</text>
+<line x1="878.2" y1="618" x2="588.2" y2="618" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="733.2" y="613" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">contato</text>
+<line x1="588.2" y1="648" x2="369.2" y2="648" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="478.8" y="643" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">201 contato</text>
+<line x1="369.2" y1="678" x2="79.2" y2="678" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="224.2" y="673" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">confirmação</text>
+<rect x="14.0" y="394" width="1508.8" height="308" fill="none" stroke="#555" stroke-width="1"/>
+<path d="M14.0,394 h34.9 v12 l-6,7 h-28.9 z" fill="#eef1f7" stroke="#555"/>
+<text x="19.0" y="408" font-size="11" font-weight="bold" font-family="Helvetica, Arial, sans-serif">alt</text>
+<text x="54.9" y="408" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[FA2: telefone já cadastrado]</text>
+<line x1="14.0" y1="516" x2="1522.8" y2="516" stroke="#555" stroke-dasharray="5,4"/>
+<text x="24.0" y="530" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[telefone novo]</text>
+</svg>

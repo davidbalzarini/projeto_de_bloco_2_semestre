@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1745" height="870" viewBox="0 0 1745 870">
+<defs><marker id="full" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker><marker id="open" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8" fill="none" stroke="#222"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<line x1="75.0" y1="58" x2="75.0" y2="860" stroke="#888" stroke-dasharray="4,4"/>
+<circle cx="75.0" cy="20" r="6" fill="none" stroke="#222"/><line x1="75.0" y1="26" x2="75.0" y2="38" stroke="#222"/><line x1="66.0" y1="30" x2="84.0" y2="30" stroke="#222"/><line x1="75.0" y1="38" x2="68.0" y2="47" stroke="#222"/><line x1="75.0" y1="38" x2="82.0" y2="47" stroke="#222"/>
+<text x="75.0" y="59" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Operador</text>
+<line x1="268.8" y1="58" x2="268.8" y2="860" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="190.6" y="14" width="156.3" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="268.8" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:ContatoCliController</text>
+<line x1="558.8" y1="58" x2="558.8" y2="860" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="480.6" y="14" width="156.3" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="558.8" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:ImportacaoController</text>
+<line x1="848.8" y1="58" x2="848.8" y2="860" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="780.1" y="14" width="137.4" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="848.8" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:ImportacaoService</text>
+<line x1="1124.5" y1="58" x2="1124.5" y2="860" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="1049.5" y="14" width="150.0" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="1124.5" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">i:ImportacaoPlanilha</text>
+<line x1="1298.5" y1="58" x2="1298.5" y2="860" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="1223.5" y="14" width="150.0" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="1298.5" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:CategoriaRepository</text>
+<line x1="1466.2" y1="58" x2="1466.2" y2="860" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="1397.5" y="14" width="137.4" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="1466.2" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:ContatoRepository</text>
+<line x1="1637.0" y1="58" x2="1637.0" y2="860" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="1558.9" y="14" width="156.3" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="1637.0" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:ImportacaoRepository</text>
+<line x1="75.0" y1="84" x2="268.8" y2="84" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="171.9" y="79" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">caminho do arquivo .csv</text>
+<path d="M268.8,114 h34 v16 h-34" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="308.8" y="118" font-size="11" font-family="Helvetica, Arial, sans-serif" fill="#111">lê o arquivo local</text>
+<line x1="268.8" y1="148" x2="558.8" y2="148" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="274.8" y="143" font-size="11" text-anchor="start" font-family="Helvetica, Arial, sans-serif" fill="#111">POST /api/importacoes/previa {nomeArquivo, conteudo}</text>
+<line x1="558.8" y1="178" x2="848.8" y2="178" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="703.8" y="173" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">previa(operador, nomeArquivo, conteudo)</text>
+<line x1="848.8" y1="208" x2="1124.5" y2="208" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="986.6" y="203" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">new ImportacaoPlanilha(...)</text>
+<line x1="848.8" y1="238" x2="1124.5" y2="238" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="986.6" y="233" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">validarFormato(cabecalho)</text>
+<line x1="558.8" y1="304" x2="268.8" y2="304" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="413.8" y="299" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">422 {erro}</text>
+<rect x="14.0" y="264" width="1717.2" height="64" fill="none" stroke="#555" stroke-width="1"/>
+<path d="M14.0,264 h34.9 v12 l-6,7 h-28.9 z" fill="#eef1f7" stroke="#555"/>
+<text x="19.0" y="278" font-size="11" font-weight="bold" font-family="Helvetica, Arial, sans-serif">opt</text>
+<text x="54.9" y="278" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[extensão ou cabeçalho inválido]</text>
+<line x1="848.8" y1="378" x2="1298.5" y2="378" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1073.7" y="373" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">findByNome(categoria)</text>
+<line x1="848.8" y1="408" x2="1466.2" y2="408" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1157.5" y="403" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">findByTelefone(telefone)</text>
+<line x1="848.8" y1="474" x2="1124.5" y2="474" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="986.6" y="469" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">rejeitarLinha(numero, conteudo, motivo)</text>
+<rect x="22.0" y="434" width="1701.2" height="64" fill="none" stroke="#555" stroke-width="1"/>
+<path d="M22.0,434 h34.9 v12 l-6,7 h-28.9 z" fill="#eef1f7" stroke="#555"/>
+<text x="27.0" y="448" font-size="11" font-weight="bold" font-family="Helvetica, Arial, sans-serif">opt</text>
+<text x="62.9" y="448" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[FA1: linha inválida]</text>
+<rect x="14.0" y="338" width="1717.2" height="168" fill="none" stroke="#555" stroke-width="1"/>
+<path d="M14.0,338 h41.2 v12 l-6,7 h-35.2 z" fill="#eef1f7" stroke="#555"/>
+<text x="19.0" y="352" font-size="11" font-weight="bold" font-family="Helvetica, Arial, sans-serif">loop</text>
+<text x="61.2" y="352" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[cada linha de dados]</text>
+<line x1="558.8" y1="520" x2="268.8" y2="520" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="413.8" y="515" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">200 {validos, rejeitadas}</text>
+<line x1="268.8" y1="550" x2="75.0" y2="550" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="171.9" y="545" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">prévia e linhas rejeitadas</text>
+<line x1="75.0" y1="580" x2="268.8" y2="580" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="171.9" y="575" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">confirma</text>
+<line x1="268.8" y1="610" x2="558.8" y2="610" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="413.8" y="605" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">POST /api/importacoes</text>
+<line x1="558.8" y1="640" x2="848.8" y2="640" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="703.8" y="635" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">confirmar(operador, nomeArquivo, conteudo)</text>
+<line x1="848.8" y1="670" x2="1637.0" y2="670" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1242.9" y="665" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">save(importacao)</text>
+<line x1="848.8" y1="700" x2="1466.2" y2="700" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1157.5" y="695" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">saveAll(contatosValidos)</text>
+<line x1="848.8" y1="730" x2="1124.5" y2="730" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="986.6" y="725" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">confirmar(totalImportados)</text>
+<line x1="848.8" y1="760" x2="1637.0" y2="760" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1242.9" y="755" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">save(importacao)</text>
+<line x1="558.8" y1="790" x2="268.8" y2="790" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="413.8" y="785" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">201 importação</text>
+<line x1="268.8" y1="820" x2="75.0" y2="820" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="171.9" y="815" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">contatos importados</text>
+</svg>

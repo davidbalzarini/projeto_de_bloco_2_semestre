@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1255" height="900" viewBox="0 0 1255 900">
+<defs><marker id="full" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#222"/></marker><marker id="open" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8" fill="none" stroke="#222"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<line x1="75.0" y1="58" x2="75.0" y2="890" stroke="#888" stroke-dasharray="4,4"/>
+<circle cx="75.0" cy="20" r="6" fill="none" stroke="#222"/><line x1="75.0" y1="26" x2="75.0" y2="38" stroke="#222"/><line x1="66.0" y1="30" x2="84.0" y2="30" stroke="#222"/><line x1="75.0" y1="38" x2="68.0" y2="47" stroke="#222"/><line x1="75.0" y1="38" x2="82.0" y2="47" stroke="#222"/>
+<text x="75.0" y="59" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">Gestor</text>
+<line x1="306.6" y1="58" x2="306.6" y2="890" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="225.3" y="14" width="162.6" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="306.6" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:WhatsAppCliController</text>
+<line x1="558.2" y1="58" x2="558.2" y2="890" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="486.4" y="14" width="143.7" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="558.2" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:WhatsAppController</text>
+<line x1="716.5" y1="58" x2="716.5" y2="890" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="654.1" y="14" width="124.8" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="716.5" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:WhatsAppService</text>
+<line x1="884.2" y1="58" x2="884.2" y2="890" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="802.9" y="14" width="162.6" height="36" rx="3" fill="#e8f0fb" stroke="#334"/>
+<text x="884.2" y="36" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" text-decoration="underline">:WahaServicoMensageria</text>
+<line x1="1153.6" y1="58" x2="1153.6" y2="890" stroke="#888" stroke-dasharray="4,4"/>
+<rect x="1081.7" y="14" width="143.7" height="36" rx="3" fill="#f3eadb" stroke="#334"/>
+<text x="1153.6" y="27" font-size="9" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#555">«sistema externo»</text>
+<text x="1153.6" y="42" font-size="11" font-weight="bold" text-anchor="middle" font-family="Helvetica, Arial, sans-serif">API WhatsApp (WAHA)</text>
+<line x1="75.0" y1="84" x2="306.6" y2="84" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="190.8" y="79" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">Conectar (ler QR code)</text>
+<line x1="306.6" y1="114" x2="558.2" y2="114" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="432.4" y="109" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">POST /api/whatsapp/conexao</text>
+<line x1="558.2" y1="144" x2="716.5" y2="144" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="637.3" y="139" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">conectar()</text>
+<line x1="716.5" y1="174" x2="884.2" y2="174" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="800.3" y="169" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">conectar()</text>
+<line x1="884.2" y1="204" x2="1153.6" y2="204" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1018.9" y="199" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">GET /api/sessions/default</text>
+<line x1="884.2" y1="270" x2="1153.6" y2="270" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1018.9" y="265" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">POST /api/sessions {name, start: true}</text>
+<line x1="884.2" y1="330" x2="1153.6" y2="330" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1018.9" y="325" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">POST /api/sessions/default/start</text>
+<line x1="884.2" y1="390" x2="1153.6" y2="390" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1018.9" y="385" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">POST /api/sessions/default/restart</text>
+<rect x="14.0" y="230" width="1227.4" height="184" fill="none" stroke="#555" stroke-width="1"/>
+<path d="M14.0,230 h34.9 v12 l-6,7 h-28.9 z" fill="#eef1f7" stroke="#555"/>
+<text x="19.0" y="244" font-size="11" font-weight="bold" font-family="Helvetica, Arial, sans-serif">alt</text>
+<text x="54.9" y="244" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[sessão não existe]</text>
+<line x1="14.0" y1="292" x2="1241.4" y2="292" stroke="#555" stroke-dasharray="5,4"/>
+<text x="24.0" y="306" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[sessão parada]</text>
+<line x1="14.0" y1="352" x2="1241.4" y2="352" stroke="#555" stroke-dasharray="5,4"/>
+<text x="24.0" y="366" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[sessão com falha]</text>
+<line x1="558.2" y1="428" x2="306.6" y2="428" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="432.4" y="423" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">200 {status}</text>
+<line x1="306.6" y1="494" x2="558.2" y2="494" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="432.4" y="489" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">GET /api/whatsapp/status</text>
+<line x1="306.6" y1="560" x2="558.2" y2="560" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="432.4" y="555" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">GET /api/whatsapp/qr.png</text>
+<line x1="558.2" y1="590" x2="716.5" y2="590" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="637.3" y="585" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">qrCodePng()</text>
+<line x1="716.5" y1="620" x2="884.2" y2="620" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="800.3" y="615" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">qrCodePng()</text>
+<line x1="884.2" y1="650" x2="1153.6" y2="650" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="1018.9" y="645" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">GET /api/default/auth/qr</text>
+<line x1="1153.6" y1="680" x2="884.2" y2="680" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="1018.9" y="675" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">PNG</text>
+<line x1="558.2" y1="710" x2="306.6" y2="710" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="432.4" y="705" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">image/png</text>
+<path d="M306.6,740 h34 v16 h-34" fill="none" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="346.6" y="744" font-size="11" font-family="Helvetica, Arial, sans-serif" fill="#111">salva qrcode-whatsapp.png e abre</text>
+<line x1="306.6" y1="774" x2="75.0" y2="774" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="190.8" y="769" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">QR code</text>
+<rect x="22.0" y="520" width="1211.4" height="278" fill="none" stroke="#555" stroke-width="1"/>
+<path d="M22.0,520 h34.9 v12 l-6,7 h-28.9 z" fill="#eef1f7" stroke="#555"/>
+<text x="27.0" y="534" font-size="11" font-weight="bold" font-family="Helvetica, Arial, sans-serif">opt</text>
+<text x="62.9" y="534" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[AGUARDANDO_QR]</text>
+<rect x="14.0" y="454" width="1227.4" height="352" fill="none" stroke="#555" stroke-width="1"/>
+<path d="M14.0,454 h41.2 v12 l-6,7 h-35.2 z" fill="#eef1f7" stroke="#555"/>
+<text x="19.0" y="468" font-size="11" font-weight="bold" font-family="Helvetica, Arial, sans-serif">loop</text>
+<text x="61.2" y="468" font-size="10.5" font-style="italic" font-family="Helvetica, Arial, sans-serif" fill="#333">[a cada 3 s, até CONECTADO ou 120 s]</text>
+<line x1="75.0" y1="820" x2="1153.6" y2="820" stroke="#222" stroke-width="1.2" marker-end="url(#full)"/>
+<text x="614.3" y="815" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">lê o QR code no celular (Aparelhos conectados)</text>
+<line x1="306.6" y1="850" x2="75.0" y2="850" stroke="#222" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="190.8" y="845" font-size="11" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" fill="#111">"WhatsApp conectado! Número ..."</text>
+</svg>

@@ -1,0 +1,27 @@
+# WAHA - WhatsApp HTTP API: gateway que conecta o Comunica Zap ao WhatsApp (leitura de QR code).
+# Subir:   docker compose up -d
+# Painel:  http://localhost:3000/dashboard  (usuário admin / senha admin)
+services:
+  waha:
+    image: devlikeapro/waha:latest
+    container_name: comunicazap-waha
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      # Precisa ser igual a waha.apiKey no config.properties
+      WAHA_API_KEY: comunicazap-chave-local
+      WAHA_DASHBOARD_USERNAME: admin
+      WAHA_DASHBOARD_PASSWORD: admin
+      WHATSAPP_SWAGGER_USERNAME: admin
+      WHATSAPP_SWAGGER_PASSWORD: admin
+      # Callbacks de status (UC11) e mensagens recebidas (UC15) vão para a API do Comunica Zap
+      WHATSAPP_HOOK_URL: http://host.docker.internal:8095/api/webhooks/whatsapp
+      WHATSAPP_HOOK_EVENTS: message,message.ack,session.status
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - waha_sessoes:/app/.sessions
+
+volumes:
+  waha_sessoes:
